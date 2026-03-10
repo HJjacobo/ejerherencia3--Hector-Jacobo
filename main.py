@@ -1,4 +1,5 @@
 from clases.herencia1.taxi import Taxi
+from clases.herencia1.auto_particular import AutoParticular
 
 def main():
 # def __init__(self,matricula,modelo,potenciaCV,numeroLicencia):
@@ -10,6 +11,14 @@ def main():
     coche.acelerar()
     coche.frenar()
     coche.cobrarCuota()
-    0
+    
+    
+    ap = AutoParticular("123","mony",15,"volvo","plata","987-G")
+    print(ap)
+    ap.subirseAuto()
+    ap.arrancarAuto()
+    ap.llegarDestino()
+    ap.bajandoAuto()
+    
 if __name__ == "__main__":
     main()
